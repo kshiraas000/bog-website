@@ -3,85 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aashna Kshirsagar - Info Card</title>
+    <title>Sample Card</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="container">
+        <h1 class="title">Sample Card</h1>
         <div class="card">
-            <!-- Header Section -->
-            <div class="card-header">
-                <div class="profile-image">
-                    <div class="avatar">AK</div>
-                </div>
-                <h1 class="name">Aashna Kshirsagar</h1>
-                <div class="title-line"></div>
+            <div class="dotted-line"></div>
+            <div class="profile-image">
+                <div class="avatar">AK</div>
             </div>
-
-            <!-- Info Section -->
-            <div class="card-content">
-                <div class="info-item">
-                    <span class="label">Major:</span>
-                    <span class="value">Computer Science</span>
-                </div>
-                <div class="info-item">
-                    <span class="label">Year:</span>
-                    <span class="value">Sophomore</span>
-                </div>
-                <div class="info-item">
-                    <span class="label">From:</span>
-                    <span class="value">Marietta, GA</span>
-                </div>
-                
-                <!-- Passion Section -->
-                <div class="passion-section">
-                    <h3>Passion for Social Good</h3>
-                    <p class="passion-text">
-                        I'm passionate about using technology to create positive social impact, particularly in education and accessibility. 
-                        I believe in making coding and computer science accessible to everyone, regardless of their background.
-                    </p>
-                </div>
-
-                <!-- Interactive Elements -->
-                <div class="interactive-section">
-                    <button class="theme-toggle" onclick="toggleTheme()">
-                        <span class="toggle-text">🌙</span>
-                    </button>
-                    
-                    <div class="color-picker">
-                        <label for="accent-color">Accent Color:</label>
-                        <input type="color" id="accent-color" value="#4CAF50" onchange="changeAccentColor(this.value)">
-                    </div>
-                </div>
-
-                <!-- Animated Elements -->
-                <div class="animated-elements">
-                    <div class="floating-icon">💻</div>
-                    <div class="floating-icon">🌟</div>
-                    <div class="floating-icon">🚀</div>
-                </div>
-            </div>
-
-            <!-- Footer -->
-            <div class="card-footer">
-                <div class="social-links">
-                    <a href="#" class="social-link" onclick="showMessage('GitHub coming soon!')">GitHub</a>
-                    <a href="#" class="social-link" onclick="showMessage('LinkedIn coming soon!')">LinkedIn</a>
-                    <a href="#" class="social-link" onclick="showMessage('Portfolio coming soon!')">Portfolio</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Message Modal -->
-        <div id="message-modal" class="modal">
-            <div class="modal-content">
-                <span class="close" onclick="closeModal()">&times;</span>
-                <p id="modal-message"></p>
+            <div class="text-block">
+                <p>Aashna is a sophomore Computer Science major who loves using technology to help people. She's passionate about making coding accessible to everyone and believes in using her skills to create positive social impact. In her free time, she enjoys learning new programming languages and working on projects that can benefit her community.</p>
             </div>
         </div>
     </div>
-
-    <script src="script.js"></script>
 </body>
 </html> 
